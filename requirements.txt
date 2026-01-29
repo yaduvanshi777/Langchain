@@ -1,0 +1,31 @@
+# Core LangChain
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-anthropic==0.0.1
+langchain-community==0.0.10
+langchain-google-genai==0.0.5
+
+# Vector Stores
+chromadb==0.4.22
+faiss-cpu==1.8.0  # Updated for Python 3.12 compatibility
+
+# Document Loaders
+pypdf==3.17.4
+docx2txt==0.8
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+tiktoken==0.5.2
+
+# Agent Tools
+duckduckgo-search==4.1.1
+
+# Optional but useful
+pydantic==2.5.3
+numpy==1.26.3
+
+# Streamlit UI
+streamlit==1.31.0
